@@ -7,12 +7,14 @@ const root = ReactDOM.createRoot(document.getElementById("root"));
 
 function showError(error) {
   root.render(
-    <pre style={{
-      padding: "20px",
-      color: "red",
-      whiteSpace: "pre-wrap",
-      fontSize: "14px"
-    }}>
+    <pre
+      style={{
+        padding: "20px",
+        color: "red",
+        whiteSpace: "pre-wrap",
+        fontSize: "14px"
+      }}
+    >
       CJ DELIGHTS ERROR:
       {"\n"}
       {String(error?.stack || error)}
